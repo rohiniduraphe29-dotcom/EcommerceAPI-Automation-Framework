@@ -16,6 +16,7 @@ import io.restassured.path.json.JsonPath;
 		int purchasecount=	js.getInt("dashboard.purchaseAmount");
 		System.out.println(purchasecount);
 		
+		
 		//3. Print Title of the first course
 		String firstTitle = js.getString("courses[1].title");
 		System.out.println("First Title of course:" + firstTitle);
