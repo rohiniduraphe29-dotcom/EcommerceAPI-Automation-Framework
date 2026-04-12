@@ -6,6 +6,8 @@ public class Git {
 		// TODO Auto-generated method stub
 		
 		System.out.println("Hello word");
+		System.out.println("Hello word1");
+		System.out.println("Hello word2");
 
 	}
 
